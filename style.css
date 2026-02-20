@@ -1,8 +1,70 @@
 body{
     background-color: black;
-}
-h1.header{
-    padding-left:500px;
+    color: rgb(255, 255, 255);
+    }
+h1.welcome{
+    padding-inline-start: 45%;
     color:rgb(255, 255, 255);
-    font-size: 40px;
+    font-size:50px    
+}
+
+/* section1- Header section */
+h1.movieTitle{
+    font-size: 90px;
+}
+h2{
+    color:rgb(255, 255, 255);
+    font-size:30px
+}
+
+/* section2- Movie section */
+section.description p.description{
+    font-size:20px;
+}
+
+
+/* section 3- Cast section */
+#caracters li {
+    display: flex;          
+    justify-content: space-around; 
+    align-items: flex-start; 
+    list-style: none;       
+    padding: 0;
+    gap: 20px;              
+    flex-wrap: wrap;        
+}
+#caracters li > div {
+
+    max-width: 300px;       
+    text-align: center;
+}
+#caracters img {
+    width: 100%;
+    height: 300px;
+    border-radius: 8px;     
+}
+
+
+
+
+
+/* section 4- Show time section */
+section.Timetable table tr{
+    background-color: aliceblue;
+    
+}
+section.Timetable tr th{
+    color:black
+}
+section.Timetable tr td{
+    color:black
+}
+
+
+
+/* section5- Footer */
+footer{
+    padding-left: 50px;
+    background-color: rgb(255, 255, 255);
+    color:black;
 }
