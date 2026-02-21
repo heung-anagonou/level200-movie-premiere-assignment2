@@ -1,12 +1,15 @@
 body{
     background-color: black;
     color: rgb(255, 255, 255);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
     }
 h1.welcome{
     padding-inline-start: 45%;
     color:rgb(255, 255, 255);
-    font-size:50px    
+    font-size:50px;
+
 }
+
 
 /* section1- Header section */
 h1.movieTitle{
@@ -18,9 +21,37 @@ h2{
 }
 
 /* section2- Movie section */
-section.description p.description{
-    font-size:20px;
+section.description div#description ul li{
+    display: inline-block;
+    width:40%;
+    vertical-align: top;
 }
+section.description div#description ul li.image img{
+    width:90%;
+    border-radius:0.35cm;
+}
+section.description div#description ul li.explication{
+    width:40%
+    
+}
+section.description div#description ul li.explication p.description{
+    font-size: 20px;
+}
+
+section.description div#description ul li.image img:hover{
+    width:100%;
+    transition-duration: 0.3s;
+
+}
+section.description div#description ul li.explication p.description:hover{
+    background-color: rgb(255, 255, 255);
+    color:black;
+    transition-duration:0.3s;
+    border-radius:0.35cm;
+    border:100%;
+}
+
+
 
 
 /* section 3- Cast section */
@@ -31,7 +62,7 @@ section.description p.description{
     list-style: none;       
     padding: 0;
     gap: 20px;              
-    flex-wrap: wrap;        
+    flex-wrap: wrap;      
 }
 #caracters li > div {
 
@@ -39,10 +70,30 @@ section.description p.description{
     text-align: center;
 }
 #caracters img {
-    width: 100%;
-    height: 300px;
+    width: 90%;
+    height:260px;
     border-radius: 8px;     
 }
+#caracters img:hover{
+    width:100%;
+    height:300px;
+    border-radius:8px;
+    transition-duration: 0.3s;
+}
+section.cast div#caracters li div:hover {
+    border-radius:8px;
+    transition-duration: 0.3s;
+    
+}
+section.cast div#caracters li div h3:hover{
+    font-size:30px;
+    transition-duration: 0.3s;
+}
+section.cast div#caracters li div p:hover{
+    font-size:30px;
+    transition-duration:0.3s;
+}
+
 
 
 
@@ -64,7 +115,7 @@ section.Timetable tr td{
 
 /* section5- Footer */
 footer{
-    padding-left: 50px;
+    padding-inline-start: 500px;
     background-color: rgb(255, 255, 255);
     color:black;
 }
